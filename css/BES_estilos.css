@@ -1,0 +1,99 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #f9f9f9;
+    color: #333;
+}
+
+/* Header */
+header {
+    background-color: #ff5722;
+    padding: 1rem 2rem;
+    text-align: center;
+}
+
+header .logo {
+    color: #fff;
+    font-size: 2rem;
+    font-weight: bold;
+}
+
+/* Presentación */
+.presentacion {
+    text-align: center;
+    padding: 2rem;
+    background: #fff3e0;
+    margin-bottom: 2rem;
+}
+
+.presentacion p {
+    font-size: 1.2rem;
+    color: #ff5722;
+    font-weight: 600;
+}
+
+.presentacion h3 {
+    font-size: 2rem;
+    margin-top: 0.5rem;
+}
+
+/* Contenedor de productos */
+.productos {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1.5rem;
+    padding: 0 2rem 2rem 2rem;
+}
+
+/* Card de producto */
+.card {
+    background-color: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    width: 250px;
+    padding: 1rem;
+    transition: transform 0.3s, box-shadow 0.3s;
+    overflow: hidden;
+    cursor: pointer;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+}
+
+.card .producto {
+    font-size: 1.2rem;
+    margin-bottom: 0.5rem;
+    color: #ff5722;
+}
+
+.card .descripcion {
+    font-size: 0.95rem;
+    margin-bottom: 0.8rem;
+    color: #555;
+}
+
+.card .precio {
+    font-weight: bold;
+    color: #333;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .productos {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .card {
+        width: 90%;
+    }
+}
